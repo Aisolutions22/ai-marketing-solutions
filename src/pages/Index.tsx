@@ -275,10 +275,10 @@ const Index = () => {
                 </li>
                 <li>
                   <a
-                    href="mailto:sales@aisolutions22.cloud"
+                    href="mailto:sales@aisolutions-egypt.com"
                     className="text-muted-foreground text-sm hover:text-primary transition-colors"
                   >
-                    Email: sales@aisolutions22.cloud
+                    Email: sales@aisolutions-egypt.com
                   </a>
                 </li>
               </ul>
