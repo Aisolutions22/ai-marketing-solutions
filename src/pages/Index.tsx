@@ -14,7 +14,7 @@ const FinancialImpact = lazy(() => import("@/components/sections/FinancialImpact
 const FinalCTA = lazy(() => import("@/components/sections/FinalCTA"));
 
 const PORTFOLIO_URL = "https://aisolutions-portfolio.lovable.app/";
-const FACEBOOK_URL = "https://www.facebook.com/share/1Cd3zk5ZU7/";
+const FACEBOOK_URL = "https://www.facebook.com/aisolutionsegypt";
 const WHATSAPP_URL = "https://wa.me/201038290203";
 
 const navLinks = [
