@@ -85,6 +85,9 @@ const FinancialImpact = () => {
         >
           <h2 className="section-title">Financial Impact Calculator</h2>
           <p className="section-subtitle">See the profit difference between traditional and AI-powered marketing</p>
+          <p className="mt-3 text-sm text-muted-foreground max-w-2xl mx-auto">
+            Illustrative estimate: assumes 60% lower CAC and added repeat purchases. Excludes product costs.
+          </p>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
