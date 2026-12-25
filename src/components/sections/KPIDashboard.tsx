@@ -57,7 +57,7 @@ const KPIDashboard = () => {
           className="text-center mb-16"
         >
           <h2 className="section-title">Automated Dashboards & Live KPIs</h2>
-          <p className="section-subtitle">Real-time metrics from our AI marketing automation campaigns</p>
+          <p className="section-subtitle">Sample dashboard with illustrative numbers, not client results</p>
         </motion.div>
 
         {/* Metric Cards */}
@@ -108,7 +108,7 @@ const KPIDashboard = () => {
           <p className="text-2xl font-body">
             <span className="text-muted-foreground">Ad Spend $10K →</span>{" "}
             <span className="text-primary font-bold">Revenue $54K →</span>{" "}
-            <span className="text-accent font-bold">Net Profit $44K (440% ROI)</span>
+            <span className="text-accent font-bold">$44K after ad spend, before product costs</span>
           </p>
         </motion.div>
 
@@ -119,7 +119,7 @@ const KPIDashboard = () => {
           viewport={{ once: true }}
           className="glass p-6 rounded-2xl"
         >
-          <h3 className="font-display text-lg text-foreground mb-6">Revenue Growth: Before vs After Automation</h3>
+          <h3 className="font-display text-lg text-foreground mb-6">Revenue Growth: Before vs After Automation (illustrative data)</h3>
           <ResponsiveContainer width="100%" height={300}>
             <AreaChart data={revenueData}>
               <defs>
