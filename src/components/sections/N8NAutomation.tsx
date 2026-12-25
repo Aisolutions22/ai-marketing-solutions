@@ -30,9 +30,9 @@ const triggers = [
 ];
 
 const highlights = [
-  { value: "60+", label: "Hours Saved Monthly", icon: Clock },
-  { value: "40%", label: "Reduced Operational Costs", icon: DollarSign },
-  { value: "3x", label: "Faster Scaling Speed", icon: Zap },
+  { value: "Order Sync", label: "Across your store platforms", icon: Clock },
+  { value: "Unified Reports", label: "All channels in one place", icon: DollarSign },
+  { value: "Slack Alerts", label: "For your team", icon: Zap },
 ];
 
 /** Small flowing particle along a connection line */
