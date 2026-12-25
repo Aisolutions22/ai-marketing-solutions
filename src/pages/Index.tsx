@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import LazySection from "@/components/LazySection";
 import { Menu, X, Facebook } from "lucide-react";
 import HeroSection from "@/components/sections/HeroSection";
-import logoImg from "@/assets/logo.png";
+import logoAsset from "@/assets/ai-solutions-egypt.png.asset.json";
 
 const KPIDashboard = lazy(() => import("@/components/sections/KPIDashboard"));
 const CustomerJourney = lazy(() => import("@/components/sections/CustomerJourney"));
@@ -61,10 +61,10 @@ const Index = () => {
             className="flex items-center gap-3 group shrink-0"
           >
             <img
-              src={logoImg}
-              alt="AI Solutions logo"
+              src={logoAsset.url}
+              alt="AI Solutions Egypt logo"
               className="h-10 w-auto"
-              width="46"
+              width="40"
               height="40"
               fetchPriority="high"
             />
@@ -202,10 +202,10 @@ const Index = () => {
             <div>
               <div className="flex items-center gap-3 mb-4">
             <img
-              src={logoImg}
-              alt="AI Solutions logo"
+              src={logoAsset.url}
+              alt="AI Solutions Egypt logo"
               className="h-10 w-auto"
-              width="46"
+              width="40"
               height="40"
               fetchPriority="high"
             />
