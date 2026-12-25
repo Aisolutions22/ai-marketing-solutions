@@ -15,7 +15,7 @@ const FinalCTA = lazy(() => import("@/components/sections/FinalCTA"));
 
 const PORTFOLIO_URL = "https://aisolutions-portfolio.lovable.app/";
 const FACEBOOK_URL = "https://www.facebook.com/share/1Cd3zk5ZU7/";
-const WHATSAPP_URL = "https://wa.me/201007292223";
+const WHATSAPP_URL = "https://wa.me/201038290203";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -270,7 +270,7 @@ const Index = () => {
                     rel="noopener noreferrer"
                     className="text-muted-foreground text-sm hover:text-primary transition-colors"
                   >
-                    WhatsApp: +20 100 729 2223
+                    WhatsApp: +20 103 829 0203
                   </a>
                 </li>
                 <li>

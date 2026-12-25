@@ -42,7 +42,7 @@ const FinalCTA = () => {
           transition={{ delay: 0.4 }}
         >
           <a
-            href="https://wa.me/201007292223?text=I%20want%20to%20start%20my%20AI%20Growth%20Plan%20with%20Ai%20Solutions"
+            href="https://wa.me/201038290203?text=I%20want%20to%20start%20my%20AI%20Growth%20Plan%20with%20Ai%20Solutions"
             target="_blank"
             rel="noopener noreferrer"
             className="cta-button text-xl inline-flex items-center gap-3"

@@ -33,7 +33,7 @@ const buildWhatsAppUrl = (params: {
     `Additional Profit with AI: +$${Math.round(params.additionalProfit).toLocaleString()}/mo`,
   ];
   const text = encodeURIComponent(lines.join("\n"));
-  const url = `https://wa.me/201007292223?text=${text}`;
+  const url = `https://wa.me/201038290203?text=${text}`;
   try {
     const parsed = new URL(url);
     if (parsed.protocol !== "https:" || parsed.hostname !== "wa.me") return null;
