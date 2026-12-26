@@ -4,7 +4,7 @@ import { ArrowRight, Bot, User, Zap, Clock, BarChart3, Target, RefreshCw, Extern
 
 const ParticleBackground = lazy(() => import("@/components/ParticleBackground"));
 
-const PORTFOLIO_URL = "https://aisolutions-portfolio.lovable.app/";
+const PROJECTS_URL = "https://aisolutions-n8n.com/projects";
 
 const comparisons = [
   { traditional: "Manual optimization", ai: "AI decision loops", iconT: User, iconA: Bot },
@@ -111,7 +111,7 @@ const HeroSection = () => {
             See the Results <ArrowRight className="w-5 h-5" />
           </a>
           <a
-            href={PORTFOLIO_URL}
+            href={PROJECTS_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-lg font-display font-bold border border-primary/30 text-primary hover:bg-primary/10 transition-all duration-300"

@@ -13,7 +13,8 @@ const ClientOnboarding = lazy(() => import("@/components/sections/ClientOnboardi
 const FinancialImpact = lazy(() => import("@/components/sections/FinancialImpact"));
 const FinalCTA = lazy(() => import("@/components/sections/FinalCTA"));
 
-const PORTFOLIO_URL = "https://aisolutions-portfolio.lovable.app/";
+const PORTFOLIO_URL = "https://aisolutions-n8n.com";
+const PROJECTS_URL = "https://aisolutions-n8n.com/projects";
 const FACEBOOK_URL = "https://www.facebook.com/aisolutionsegypt";
 const WHATSAPP_URL = "https://wa.me/201038290203";
 
@@ -111,7 +112,7 @@ const Index = () => {
               <Facebook className="w-5 h-5" />
             </a>
             <a
-              href={PORTFOLIO_URL}
+              href={PROJECTS_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="ml-2 px-5 py-2 text-sm font-display font-semibold rounded-lg bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all duration-200"
