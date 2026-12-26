@@ -1,56 +1,61 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <!-- Critical inline styles for instant FCP/LCP -->
     <style>
-      body{margin:0;background:#0a0f1a;color:#e5e7eb}
+      body{margin:0;background:#fbfaf7;color:#0f172a}
       #root{min-height:100vh}
-      .prerender-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:0 1rem}
-      .prerender-hero h1{font-family:system-ui,sans-serif;font-size:clamp(2rem,5vw,4.5rem);font-weight:800;line-height:1.1;margin:0 0 1.5rem;color:#e5e7eb}
-      .prerender-hero h1 span{color:#3b82f6}
-      .prerender-hero p{font-family:system-ui,sans-serif;font-size:clamp(1rem,2.5vw,1.5rem);color:#6b7280;margin:0;max-width:40rem}
+      .prerender-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:0 1rem;font-family:system-ui,sans-serif}
+      .prerender-hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.3;margin:0 0 1rem}
+      .prerender-hero h1 span{color:#097c5d;display:block}
+      .prerender-hero p{font-size:1.1rem;color:#515a6b;margin:0;max-width:40rem}
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/orbitron/v31/yMJRMIlzdpvBhQQL_Qq7dy0.woff2" crossorigin />
     <!-- Load Google Fonts asynchronously to avoid render-blocking -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-    <title>AI Marketing Solutions | Professional AI Automation Agency</title>
-    <meta name="description" content="Transforming e-commerce with AI-driven marketing automation, replacing traditional media buying with intelligent n8n workflows.">
-    <meta name="keywords" content="AI Marketing Automation, E-commerce Scaling, Automated Dashboards, n8n Automation, AI Agents">
-    <meta name="author" content="AI Solutions" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap" /></noscript>
+    <title>AI Marketing Solutions | سيستم AI وأتمتة لمتاجر التجارة الإلكترونية</title>
+    <meta name="description" content="سيستم AI وأتمتة يتابع إعلانات متجرك وأوردراتك، يحسب صافي ربحك الحقيقي ويقترح القرار، مع إدارة المحتوى والإعلانات. AI and automation for online stores.">
+    <meta name="keywords" content="AI marketing automation, e-commerce automation, n8n, MCP, media buying, أتمتة التسويق, متاجر إلكترونية">
+    <meta name="author" content="AI Solutions Egypt" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/7f4w0QFV8yQL73pXTCYCw1V97Vv2/social-images/social-1773106174741-Ai_Marketing_agent.webp">
+    <meta property="og:image" content="https://ai-marketing-solutions.lovable.app/og.png">
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/7f4w0QFV8yQL73pXTCYCw1V97Vv2/social-images/social-1773106174741-Ai_Marketing_agent.webp">
-    <meta property="og:title" content="AI Marketing Solutions | Professional AI Automation Agency">
-    <meta name="twitter:title" content="AI Marketing Solutions | Professional AI Automation Agency">
-    <meta property="og:description" content="Transforming e-commerce with AI-driven marketing automation, replacing traditional media buying with intelligent n8n workflows.">
-    <meta name="twitter:description" content="Transforming e-commerce with AI-driven marketing automation, replacing traditional media buying with intelligent n8n workflows.">
+    <meta name="twitter:image" content="https://ai-marketing-solutions.lovable.app/og.png">
+    <meta property="og:title" content="AI Marketing Solutions | إعلاناتك بتبيع، بس بتكسّبك كام؟">
+    <meta name="twitter:title" content="AI Marketing Solutions | إعلاناتك بتبيع، بس بتكسّبك كام؟">
+    <meta property="og:description" content="سيستم AI وأتمتة لمتجرك: صافي ربح واضح، تأكيد أوردرات، وقرارات إعلانات بموافقة إنسان.">
+    <meta name="twitter:description" content="سيستم AI وأتمتة لمتجرك: صافي ربح واضح، تأكيد أوردرات، وقرارات إعلانات بموافقة إنسان.">
     <meta property="og:url" content="https://ai-marketing-solutions.lovable.app/" />
     <link rel="canonical" href="https://ai-marketing-solutions.lovable.app/" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Ai Solutions",
+        "@type": "Service",
+        "name": "AI Marketing Solutions",
         "url": "https://ai-marketing-solutions.lovable.app/",
-        "logo": "https://ai-marketing-solutions.lovable.app/__l5e/assets-v1/8a625055-f854-4958-b0e9-c3fc14b7a11b/ai-solutions-egypt.png",
-        "description": "AI marketing automation agency engineering revenue systems for e-commerce with n8n workflows and autonomous AI agents."
+        "serviceType": "AI and automation for e-commerce marketing",
+        "description": "Automation, AI agents and marketing management for online stores, with a person approving spend decisions.",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://aisolutions-egypt.com/#organization",
+          "name": "AI Solutions Egypt",
+          "url": "https://aisolutions-egypt.com"
+        }
       }
     </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "Ai Solutions",
+        "name": "AI Marketing Solutions",
         "url": "https://ai-marketing-solutions.lovable.app/",
-        "description": "AI Marketing Automation & E-commerce Scaling Engine."
+        "inLanguage": ["ar", "en"]
       }
     </script>
   </head>
@@ -58,8 +63,8 @@
     <div id="root">
       <!-- Pre-render skeleton for instant FCP/LCP — replaced by React on mount -->
       <div class="prerender-hero">
-        <h1>AI Marketing Automation<br><span>E-commerce Scaling Engine</span></h1>
-        <p style="font-size:clamp(1.25rem,2.5vw,1.5rem);color:#9ca3af;margin:0 auto;max-width:42rem">We don't manage ads. We engineer revenue systems.</p>
+        <h1>إعلاناتك بتبيع.<span>بس بتكسّبك كام؟</span></h1>
+        <p>سيستم AI وأتمتة لأصحاب المتاجر والمواقع الإلكترونية.</p>
       </div>
     </div>
     <script type="module" src="/src/main.tsx"></script>

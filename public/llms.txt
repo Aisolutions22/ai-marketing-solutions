@@ -1,13 +1,15 @@
-# Ai Solutions
+# AI Marketing Solutions
 
-> AI marketing automation agency that replaces traditional media buying with intelligent n8n workflows, autonomous AI agents, and live KPI dashboards for e-commerce brands.
+> A service concept by AI Solutions Egypt: automation (n8n), AI agents connected through MCP, and a person who approves spend decisions, for online stores. The page is available in Arabic and English.
 
-Ai Solutions engineers revenue systems for e-commerce: AI-driven ad optimization, automated customer journeys, retention workflows, and 24/7 AI agents — measured through live dashboards instead of weekly reports.
+The system collects ad and store numbers, confirms orders on WhatsApp, follows up with customers who opted in, and proposes budget decisions. Content publishing, media buying and campaign control are managed by a person. The page's demo and calculator use sample data and stated assumptions, not client results.
 
 ## Pages
 
-- [Home](/): Overview of the AI marketing automation platform, KPI dashboard, customer journey, AI agents, n8n automation, onboarding, and financial impact.
+- [Home](/): How the system works, an interactive demo, a net-profit calculator, services and FAQ.
+- [SEO automation guide](/blog/ecommerce-seo-automation): How keyword research and topic clustering can be automated for a store.
 
 ## Optional
 
-- [Portfolio](https://aisolutions-n8n.com): Selected client work and case studies.
+- [Portfolio](https://aisolutions-n8n.com): Mohamed Ali Hafez's work and projects.
+- [Company](https://aisolutions-egypt.com): AI Solutions Egypt.

@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Bot, Search, Layers, Workflow, CheckCircle2 } from "lucide-react";
@@ -5,16 +6,28 @@ import { ArrowLeft, Bot, Search, Layers, Workflow, CheckCircle2 } from "lucide-r
 const URL = "https://ai-marketing-solutions.lovable.app/blog/ecommerce-seo-automation";
 const TITLE = "E-commerce SEO Automation with AI Agents: A How-To Guide";
 const DESC =
-  "Step-by-step guide to automating e-commerce keyword research and topic clustering with autonomous AI agents and n8n workflows. Replace manual SEO tools with a 24/7 SEO Research Agent.";
+  "Step-by-step guide to automating e-commerce keyword research and topic clustering with AI agents and n8n workflows, with a person approving what gets published.";
 
 const EcommerceSeoAutomation = () => {
+  // This guide is English only, whatever language the landing page is in.
+  useEffect(() => {
+    const { lang, dir } = document.documentElement;
+    document.documentElement.lang = "en";
+    document.documentElement.dir = "ltr";
+    window.scrollTo(0, 0);
+    return () => {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = dir;
+    };
+  }, []);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: TITLE,
     description: DESC,
-    author: { "@type": "Organization", name: "Ai Solutions" },
-    publisher: { "@type": "Organization", name: "Ai Solutions" },
+    author: { "@type": "Organization", name: "AI Solutions Egypt" },
+    publisher: { "@type": "Organization", name: "AI Solutions Egypt" },
     datePublished: "2026-06-28",
     mainEntityOfPage: URL,
   };
@@ -32,13 +45,13 @@ const EcommerceSeoAutomation = () => {
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 
-      <header className="border-b border-glass-border glass-strong">
+      <header className="border-b border-border bg-card">
         <div className="max-w-3xl mx-auto px-5 sm:px-8 py-5">
           <Link
             to="/"
             className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
-            <ArrowLeft className="w-4 h-4" /> Back to Ai Solutions
+            <ArrowLeft className="w-4 h-4" /> Back to AI Solutions Egypt
           </Link>
         </div>
       </header>
@@ -51,8 +64,7 @@ const EcommerceSeoAutomation = () => {
         <p className="text-lg text-muted-foreground leading-relaxed mb-12">
           A practical how-to guide for replacing manual SEO tool workflows with autonomous AI agents and
           n8n. Automate keyword discovery, topic clustering, and content briefs for your Shopify or
-          WooCommerce store — and rank for high-intent terms like <em>ai marketing tools</em> and
-          <em> seo automation</em> without hiring an agency.
+          WooCommerce store, so your team spends its time reviewing instead of researching.
         </p>
 
         <div className="glass p-6 rounded-xl mb-12">
@@ -138,31 +150,29 @@ const EcommerceSeoAutomation = () => {
         </section>
 
         <section className="mb-12">
-          <h2 className="font-display text-2xl font-bold mb-4">5. What This Looks Like at Ai Solutions</h2>
+          <h2 className="font-display text-2xl font-bold mb-4">5. How We Approach It</h2>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            Our <Link to="/#agents" className="text-primary hover:underline">SEO Research Agent</Link>{" "}
-            runs this exact pipeline 24/7 for e-commerce brands. It plugs into the same{" "}
-            <Link to="/#automation" className="text-primary hover:underline">n8n automation layer</Link>{" "}
-            that powers our Content, Media Buying, and Retention agents — so a new keyword cluster
-            doesn't just become a brief, it becomes a published post, an ad creative test, and a
-            retention email sequence.
+            This is the pipeline we design for a store, as part of the same{" "}
+            <Link to="/#how" className="text-primary hover:underline">automation and AI system</Link>{" "}
+            that covers ads, orders and follow-up. A new keyword cluster becomes a brief, a draft
+            post and an ad idea, and a person reviews each one before it goes out.
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            No tool subscriptions. No SEO agency retainer. Just an agent that compounds your organic
-            traffic while you focus on product.
+            The data tools and model usage have their own monthly cost, and rankings take time.
+            What the system removes is the manual work between research and publishing.
           </p>
         </section>
 
         <div className="glass-strong p-8 rounded-2xl text-center">
           <h3 className="font-display text-xl font-bold mb-3">Ready to automate your e-commerce SEO?</h3>
           <p className="text-muted-foreground text-sm mb-6">
-            See the full AI agent system that replaces your media buyer and SEO team.
+            See how automation, AI and a person in charge work together on a store.
           </p>
           <Link
             to="/#contact"
             className="inline-block px-6 py-3 rounded-lg bg-primary/10 text-primary border border-primary/20 hover:bg-primary/20 transition-all font-display font-semibold"
           >
-            Talk to Ai Solutions
+            Talk to us
           </Link>
         </div>
       </article>

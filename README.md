@@ -1,38 +1,29 @@
 # AI Marketing Solutions
 
-**From traditional media buying to an AI growth engine.**
-An interactive showcase of how AI agents and n8n automation run the full e-commerce marketing loop: ads, content, SEO, retention and reporting.
+**AI and automation for online stores, with a person making the money decisions.**
+Arabic-first (English via the header switch or `?lang=en`).
 
 🔗 **Live demo:** [ai-marketing-solutions.lovable.app](https://ai-marketing-solutions.lovable.app)
 
-<!-- TODO: add a screenshot here, e.g. ![Screenshot](docs/screenshot.png) -->
-
 ---
 
-## The problem
+## The idea
 
-Most e-commerce teams still run marketing by hand: separate ad accounts, manual reports, slow budget decisions and follow-ups that slip. This project shows the same customer journey run by a system instead of a spreadsheet.
-
-## What's inside
+A store can sell well and still lose money: losing ads run overnight, unconfirmed cash-on-delivery orders come back, and ROAS ignores product cost. The page shows how a system handles that.
 
 | Section | What it shows |
 |---|---|
-| **Traditional vs AI Growth Engine** | One toggle to compare the manual journey with the automated one |
-| **Customer journey intelligence** | Traffic → Lead → Purchase → Upsell → Retention, tracked end to end |
-| **AI marketing agents** | Content, Media Buying, SEO Research, Website & CRO, Social Moderation, Reporting and Retention agents |
-| **n8n automation** | Order sync across platforms, ad audience updates, email and WhatsApp flows, Slack alerts, unified reports |
-| **Financial impact calculator** | Enter ad spend, AOV, conversion rate and CAC to estimate ROAS and savings |
-| **Live KPI dashboard** | The metrics a growth team watches every day |
-| **Client onboarding** | What the first days of setup look like |
-| **E-commerce SEO automation guide** | How the SEO Research Agent works step by step |
+| **Control room demo** | Approve or reject a budget proposal and see the projected profit change (sample data) |
+| **How it works** | Automation (n8n), AI agent (MCP), human approval, and who does what |
+| **Order journey** | Ad to repeat purchase, stage by stage |
+| **Net profit calculator** | Product cost, ad spend and refused orders included; three stated scenarios |
+| **Services** | Setup, content, media buying, numbers and campaign control |
 
-## Channels and platforms covered
-
-Meta, Google, Snapchat, LinkedIn and X Ads · Shopify, WooCommerce and WordPress · WhatsApp, email and Slack
+The calculator logic is in `src/lib/growthModel.ts` and tested in `src/test/growthModel.test.ts`. All copy is in `src/content/copy.ts`.
 
 ## Built with
 
-React · TypeScript · Vite · Tailwind CSS · shadcn/ui · built with Lovable
+React · TypeScript · Vite · Tailwind CSS · shadcn/ui · started on Lovable
 
 ## Want this for your store?
 

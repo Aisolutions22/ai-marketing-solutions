@@ -1,31 +1,4 @@
-/* Fonts loaded via index.html to avoid render-blocking @import */
-
-@font-face {
-  font-family: 'Orbitron';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('https://fonts.gstatic.com/s/orbitron/v31/yMJRMIlzdpvBhQQL_Qq7dy0.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url('https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZ9hiJ-Ek-_EeA.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 400 500;
-  font-display: swap;
-  src: url('https://fonts.gstatic.com/s/jetbrainsmono/v18/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjPVmUsaaDhw.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+/* Fonts are loaded in index.html so they do not block rendering. */
 
 @tailwind base;
 @tailwind components;
@@ -33,54 +6,49 @@
 
 @layer base {
   :root {
-    --background: 222 47% 5%;
-    --foreground: 210 40% 96%;
+    --background: 45 33% 98%;
+    --foreground: 222 47% 11%;
 
-    --card: 222 40% 8%;
-    --card-foreground: 210 40% 96%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
 
-    --popover: 222 40% 8%;
-    --popover-foreground: 210 40% 96%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
 
-    --primary: 217 91% 60%;
-    --primary-foreground: 222 47% 5%;
+    --primary: 164 86% 26%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 263 70% 55%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 250 62% 55%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 222 30% 14%;
-    --muted-foreground: 215 20% 55%;
+    --muted: 216 24% 94%;
+    --muted-foreground: 220 13% 37%;
 
-    --accent: 263 70% 55%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 250 62% 55%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 352 70% 46%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 217 30% 18%;
-    --input: 217 30% 18%;
-    --ring: 217 91% 60%;
+    --border: 218 20% 88%;
+    --input: 218 18% 80%;
+    --ring: 164 86% 26%;
 
     --radius: 0.75rem;
 
-    --neon-blue: 217 91% 60%;
-    --neon-purple: 263 70% 55%;
-    --neon-cyan: 190 95% 55%;
-    --glass-bg: 222 40% 8%;
-    --glass-border: 217 30% 22%;
+    --ink: 222 47% 9%;
+    --ink-foreground: 210 40% 96%;
 
-    --sidebar-background: 222 40% 6%;
-    --sidebar-foreground: 210 40% 96%;
-    --sidebar-primary: 217 91% 60%;
-    --sidebar-primary-foreground: 222 47% 5%;
-    --sidebar-accent: 263 70% 55%;
-    --sidebar-accent-foreground: 210 40% 98%;
-    --sidebar-border: 217 30% 18%;
-    --sidebar-ring: 217 91% 60%;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 164 86% 26%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 216 24% 94%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 218 20% 88%;
+    --sidebar-ring: 164 86% 26%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
@@ -90,78 +58,91 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Orbitron', sans-serif;
+    @apply font-display;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
   }
 }
 
 @layer components {
-  .glass {
-    @apply bg-card/60 backdrop-blur-xl border border-glass-border rounded-xl;
+  .ink {
+    background-color: hsl(var(--ink));
+    color: hsl(var(--ink-foreground));
   }
 
-  .glass-strong {
-    @apply bg-card/80 backdrop-blur-2xl border border-glass-border rounded-xl;
-  }
-
-  .neon-glow-blue {
-    box-shadow: 0 0 20px hsl(217 91% 60% / 0.3), 0 0 60px hsl(217 91% 60% / 0.1);
-  }
-
-  .neon-glow-purple {
-    box-shadow: 0 0 20px hsl(263 70% 55% / 0.3), 0 0 60px hsl(263 70% 55% / 0.1);
-  }
-
-  .neon-text-blue {
-    text-shadow: 0 0 10px hsl(217 91% 60% / 0.5), 0 0 30px hsl(217 91% 60% / 0.2);
-  }
-
-  .neon-text-purple {
-    text-shadow: 0 0 10px hsl(263 70% 55% / 0.5), 0 0 30px hsl(263 70% 55% / 0.2);
-  }
-
-  .gradient-primary {
-    @apply bg-gradient-to-r from-primary to-accent;
-  }
-
-  .gradient-text {
-    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  .surface {
+    @apply rounded-2xl border border-border bg-card shadow-sm;
   }
 
   .section-container {
-    @apply max-w-6xl mx-auto px-5 sm:px-8 lg:px-10 py-[120px];
+    @apply mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-24;
   }
 
-  .metric-card {
-    @apply glass p-6 rounded-2xl neon-glow-blue transition-all duration-500 hover:scale-105;
-  }
-
-  .agent-node {
-    @apply glass p-4 rounded-xl cursor-pointer transition-all duration-300 hover:neon-glow-purple hover:border-accent/50;
-  }
-
-  .cta-button {
-    @apply gradient-primary text-primary-foreground font-display font-bold px-8 py-4 rounded-xl text-lg neon-glow-blue transition-all duration-300 hover:scale-105 hover:shadow-[0_0_40px_hsl(217_91%_60%/0.5)];
+  .eyebrow {
+    @apply mb-3 text-sm font-semibold text-primary;
   }
 
   .section-title {
-    @apply font-display text-3xl md:text-5xl font-bold gradient-text mb-4;
+    @apply font-display text-[1.875rem] font-bold leading-[1.45] md:text-[2.25rem];
   }
 
   .section-subtitle {
-    @apply text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto;
+    @apply mt-3 text-lg leading-relaxed text-muted-foreground;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3.5 font-display font-semibold text-primary-foreground transition hover:brightness-110;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-input bg-transparent px-6 py-3.5 font-display font-semibold text-foreground transition hover:bg-muted;
+  }
+
+  .nav-link {
+    @apply rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground;
+  }
+
+  .segmented {
+    @apply inline-flex rounded-xl bg-muted p-1;
+  }
+
+  .segmented button {
+    @apply rounded-lg px-3 py-1.5 text-xs font-semibold text-muted-foreground transition-colors;
+  }
+
+  .segmented button[aria-pressed="true"] {
+    @apply bg-card text-foreground shadow-sm;
+  }
+
+  .hero-backdrop {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(60% 50% at 15% 10%, hsl(var(--primary) / 0.1), transparent 70%),
+      radial-gradient(50% 45% at 90% 25%, hsl(var(--accent) / 0.1), transparent 70%),
+      linear-gradient(hsl(var(--border) / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.5) 1px, transparent 1px);
+    background-size: auto, auto, 44px 44px, 44px 44px;
+    -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent);
+    mask-image: linear-gradient(to bottom, black 55%, transparent);
+  }
+
+  /* Used by the SEO guide page */
+  .glass,
+  .glass-strong {
+    @apply rounded-xl border border-border bg-card shadow-sm;
+  }
+
+  .gradient-text {
+    @apply text-foreground;
   }
 }
 
 @layer utilities {
-  .font-display {
-    font-family: 'Orbitron', sans-serif;
-  }
-
-  .font-body {
-    font-family: 'Inter', sans-serif;
-  }
-
-  .font-mono {
-    font-family: 'JetBrains Mono', monospace;
+  .num {
+    font-variant-numeric: tabular-nums;
   }
 }
